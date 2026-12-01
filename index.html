@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sri Aiswaryaa Fine Arts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FFFDD0;--iv:#F8F3E9;--gold:#D5A64A;--gt:#8a5f12;--b:#762E43;--bd:#3d1421;--ink:#3b1a26;--g:70px;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(min-width:600px){:root{--g:120px}}@media(min-width:1100px){:root{--g:180px}}
+html{scroll-behavior:auto}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;padding-right:var(--g);background:var(--cream);color:var(--ink);font:400 16px/1.7 'Jost',system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+section{position:relative;padding:96px 0}
+.pat{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cpath d='M32 4l28 28-28 28L4 32z M32 18l14 14-14 14-14-14z' fill='none' stroke='%23D5A64A' stroke-opacity='.18'/%3E%3Ccircle cx='32' cy='32' r='3' fill='none' stroke='%23D5A64A' stroke-opacity='.25'/%3E%3C/svg%3E")}
+.iv{background-color:var(--iv)}
+.dk{background:linear-gradient(160deg,var(--b),var(--bd));color:var(--cream)}
+.dk h2{color:#f0cf86}
+.sh{text-align:center;max-width:640px;margin:0 auto 52px}
+.sh h2,.h2{font-size:clamp(2.1rem,4.6vw,3.3rem);color:var(--b)}
+.sh p{margin:12px 0 0;opacity:.85}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--gold);margin-top:14px}
+.orn::before,.orn::after{content:"";height:1px;width:70px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn::after{transform:scaleX(-1)}
+.btn{display:inline-block;padding:13px 28px;border-radius:40px;font:500 1rem 'Jost',sans-serif;border:1px solid var(--gold);transition:transform .3s,box-shadow .3s,background .3s;cursor:pointer;background:none;color:var(--b)}
+.gold{background:linear-gradient(135deg,#ecc97a,var(--gold) 55%,#b98a32);color:#2a1a10;box-shadow:0 6px 20px rgba(213,166,74,.35)}
+.gold:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(213,166,74,.55)}
+.ghost{border-color:var(--b)}.ghost:hover{background:rgba(118,46,67,.08)}
+.dk .ghost{color:var(--cream);border-color:var(--gold)}
+:focus-visible{outline:2px solid var(--b);outline-offset:3px}
+nav{position:fixed;top:0;left:0;right:var(--g);z-index:50;padding-top:env(safe-area-inset-top,0px);background:rgba(255,253,208,.97);border-bottom:1px solid var(--gold);box-shadow:0 2px 18px rgba(118,46,67,.08)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;max-width:none;padding:0 22px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:var(--b);white-space:nowrap}
+.links{display:flex;gap:26px;align-items:center}
+.links a:not(.btn){position:relative;padding:4px 0;color:var(--b)}
+.links a:not(.btn)::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.links a.on::after,.links a:not(.btn):hover::after{transform:scaleX(1)}
+nav .btn{padding:9px 22px}
+.burger{display:none;background:none;border:0;color:var(--b);font-size:1.7rem;cursor:pointer}
+#home{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;overflow:hidden;background:radial-gradient(ellipse 55% 65% at 80% 40%,rgba(213,166,74,.35),transparent 70%),radial-gradient(ellipse 40% 40% at 5% 95%,rgba(118,46,67,.14),transparent 70%),var(--cream)}
+.mand{position:absolute;right:-12%;top:50%;width:min(760px,95%);opacity:.5;animation:sp 140s linear infinite;pointer-events:none}
+@keyframes sp{from{transform:translateY(-50%) rotate(0)}to{transform:translateY(-50%) rotate(360deg)}}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;position:relative}
+.tag{display:inline-block;border:1px solid var(--gold);background:rgba(255,255,255,.5);padding:6px 16px;border-radius:30px;color:var(--gt);font-size:.9rem;margin-bottom:22px}
+#home h1{font-size:clamp(2.7rem,6.4vw,5.2rem);background:linear-gradient(120deg,#762E43,#3d1421 45%,#b98a32 75%,#762E43);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.4rem,3vw,2rem);color:var(--gt);margin:14px 0 6px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.frame{position:relative;aspect-ratio:4/5;width:100%;max-width:400px;margin:auto;border-radius:200px 200px 14px 14px;border:2px solid var(--gold);padding:10px;box-shadow:0 0 0 8px rgba(213,166,74,.15),0 24px 60px rgba(118,46,67,.22)}
+.frame .ph{height:100%;border-radius:190px 190px 6px 6px}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;font-size:.88rem;color:#7a5560;border:1.5px dashed var(--gold);background:linear-gradient(160deg,#f7edb4,#efe0a0)}
+.dk .ph{color:var(--cream);background:rgba(255,253,208,.08)}
+.note{position:absolute;color:var(--gold);font-size:1.7rem;pointer-events:none;animation:fl 8s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0);opacity:.3}50%{transform:translateY(-24px);opacity:.9}}
+.gf{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.card{position:relative;min-height:290px;padding:28px 20px;border:1px solid var(--gold);border-radius:14px;background:#fff;box-shadow:0 0 0 5px rgba(213,166,74,.12),0 10px 26px rgba(118,46,67,.1);overflow:hidden;cursor:pointer;transition:transform .35s}
+.card:hover{transform:translateY(-6px)}
+.ico{width:54px;height:54px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gt);font-size:1.5rem;margin-bottom:14px;background:var(--cream)}
+.card h3{font-size:1.5rem;margin-bottom:8px;color:var(--b)}
+.card p{margin:0;font-size:.95rem}
+.card small{position:absolute;left:20px;bottom:16px;color:var(--gt);font-weight:500}
+.bk{position:absolute;inset:0;padding:26px 20px;background:linear-gradient(160deg,var(--b),var(--bd));color:var(--cream);opacity:0;transition:opacity .35s;font-size:.93rem}
+.bk b{display:block;font:600 1.4rem 'Cormorant Garamond',serif;color:#f0cf86;margin-bottom:8px}
+.card:hover .bk,.card:focus .bk,.card.open .bk{opacity:1}
+.wg{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.wg .ph{aspect-ratio:4/5;border-radius:14px;border:2px solid var(--gold)}
+.pt{display:flex;gap:16px;padding:16px 0;border-top:1px solid rgba(213,166,74,.4);font-size:1.08rem}
+.pt span{color:var(--gold);font-size:1.3rem}
+.g6{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.ic{border-radius:14px;overflow:hidden;border:1px solid var(--gold);background:#fff;transition:transform .35s,box-shadow .35s;box-shadow:0 8px 22px rgba(118,46,67,.1)}
+.ic .ph{aspect-ratio:4/3;border:0;border-bottom:1px dashed var(--gold);border-radius:0}
+.ic:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(118,46,67,.22)}
+.ic h3{padding:16px 20px;font-size:1.55rem;color:var(--b)}
+.ctr{text-align:center;margin-top:44px}
+.gh{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:160px;gap:14px}
+.gh .ph{border-radius:10px}.gh .big{grid-column:span 2;grid-row:span 2}
+.rw{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 20px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
+.rc{flex:0 0 min(340px,82%);scroll-snap-align:start;background:#fff;border:1px solid var(--gold);border-radius:14px;padding:22px;box-shadow:0 8px 22px rgba(118,46,67,.1)}
+.rc p{margin:12px 0 0;font-size:.97rem}
+.rh{display:flex;gap:12px;align-items:center}
+.av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#ecc97a,var(--gold));display:grid;place-items:center;font:700 1.3rem 'Cormorant Garamond',serif;color:#3d1421;flex:none}
+.rh b{display:block;line-height:1.3;color:var(--b)}.rh i{font-size:.8rem;opacity:.7;font-style:normal}
+.arr{display:flex;gap:10px;justify-content:center;margin-top:10px}
+.arr button{width:46px;height:46px;border-radius:50%;border:1px solid var(--b);background:none;color:var(--b);font-size:1.3rem;cursor:pointer}
+.arr button:hover{background:var(--b);color:var(--cream)}
+#join{text-align:center;border-block:1px solid var(--gold)}
+#join h2{font-size:clamp(2.2rem,5.4vw,4rem)}
+#join p{max-width:560px;margin:18px auto 30px;opacity:.9}
+.nums{margin-top:26px;display:flex;gap:28px;justify-content:center;flex-wrap:wrap;font:600 1.7rem 'Cormorant Garamond',serif;color:#f0cf86}
+.lg{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:center}
+.mp{position:relative;aspect-ratio:16/10;border-radius:14px;border:2px solid var(--gold);background:repeating-linear-gradient(0deg,transparent 0 38px,rgba(213,166,74,.3) 38px 39px),repeating-linear-gradient(90deg,transparent 0 38px,rgba(213,166,74,.3) 38px 39px),#f7edb4;display:grid;place-items:center;color:var(--b);font-size:3rem}
+.mp span{font:600 1rem 'Jost',sans-serif;background:var(--cream);border:1px solid var(--gold);border-radius:30px;padding:6px 16px;margin-top:-10px}
+footer{background:var(--bd);color:var(--cream);border-top:3px solid var(--gold);padding:56px 0 26px;font-size:.95rem}
+.fg{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:34px}
+footer h3{font-size:1.3rem;color:#f0cf86;margin-bottom:10px}
+footer li{list-style:none;margin:6px 0}footer ul{padding:0;margin:0}
+footer a:hover{color:var(--gold)}
+.copy{margin-top:34px;padding-top:18px;border-top:1px solid rgba(213,166,74,.3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;opacity:.8;font-size:.88rem}
+#v{position:fixed;top:0;right:0;width:var(--g);height:100%;z-index:60;pointer-events:none;background:linear-gradient(90deg,#f1e6a0,#FFFDD0);border-left:1px solid var(--gold)}
+#md{position:fixed;inset:0;z-index:100;background:rgba(40,12,22,.6);display:none;align-items:center;justify-content:center;padding:20px}
+#md.show{display:flex}
+#md div{background:var(--cream);border:2px solid var(--gold);border-radius:14px;max-width:640px;max-height:84vh;overflow:auto;padding:30px;position:relative}
+#md h2{color:var(--b);margin-bottom:12px;font-size:2rem}
+#md button{position:absolute;top:10px;right:14px;background:none;border:0;font-size:1.6rem;color:var(--b);cursor:pointer}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:1000px){.hg,.wg,.lg,.fg{grid-template-columns:1fr}.wg .ph{max-width:360px;margin:auto}.gh{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:820px){.burger{display:block}
+.links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--cream);padding:10px 22px 22px;border-bottom:1px solid var(--gold);transform:translateY(-12px);opacity:0;pointer-events:none;transition:.3s;align-items:stretch}
+.links.open{transform:none;opacity:1;pointer-events:auto}.links a{padding:12px 0}.links .btn{text-align:center}
+section{padding:70px 0}.frame{max-width:290px}}
+@media(max-width:560px){.logo{font-size:1.05rem}.gh{grid-auto-rows:120px}.nums{font-size:1.4rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="v" aria-hidden="true"></canvas>
+<nav><div class="wrap">
+<a href="#home" class="logo">Sri Aiswaryaa Fine Arts</a>
+<button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+<div class="links" id="links">
+<a href="#home" data-s="home">Home</a><a href="#about" data-s="about">About</a><a href="#instruments" data-s="instruments">Instruments</a><a href="#location" data-s="location">Location</a><a href="#reviews" data-s="reviews">Reviews</a>
+<a href="#join" class="btn gold">Enrol Now</a>
+</div></div></nav>
+
+<header id="home">
+<svg class="mand" id="mand" viewBox="-100 -100 200 200" fill="none" stroke="#D5A64A" stroke-width=".35"><circle r="97"/><circle r="92"/><circle r="62"/><circle r="30"/></svg>
+<span class="note" style="left:6%;top:24%">♪</span><span class="note" style="left:46%;top:14%;animation-delay:-3s">♫</span><span class="note" style="left:50%;bottom:10%;animation-delay:-5s">♩</span>
+<div class="wrap hg">
+<div>
+<span class="tag">Proudly opens New Intake 2026 for Classical Music Classes.</span>
+<h1>Sri Aiswaryaa Fine Arts</h1>
+<p class="sub">Preserving Tradition, Nurturing Talent.</p>
+<p>Classical Music &amp; Arts Academy</p>
+<div class="btns"><a href="#join" class="btn gold">Enrol Now</a><a href="#facts" class="btn ghost">Explore Our Academy</a></div>
+</div>
+<div class="frame"><div class="ph">PHOTO PLACEHOLDER<br>Indian classical dance or music photograph</div></div>
+</div>
+</header>
+
+<section id="facts" class="iv pat">
+<div class="wrap">
+<div class="sh rv"><h2>Quick Facts for New Students</h2><p>Everything you need to know before you begin!</p><div class="orn">✦</div></div>
+<div class="gf" id="gf"></div>
+</div>
+</section>
+
+<section id="about" class="dk pat">
+<div class="wrap wg">
+<div class="ph rv">PHOTO PLACEHOLDER<br>Teacher guiding a student with a traditional instrument</div>
+<div class="rv">
+<h2 class="h2" style="color:#f0cf86;margin-bottom:24px">Why Choose Sri Aiswaryaa?</h2>
+<div class="pt"><span>✦</span><div>Trained and experienced teachers.</div></div>
+<div class="pt"><span>✦</span><div>Focus on basics, discipline and stage performance.</div></div>
+<div class="pt"><span>✦</span><div>Traditional and proven teaching methods.</div></div>
+<div class="pt"><span>✦</span><div>Supportive learning environment.</div></div>
+</div></div>
+</section>
+
+<section id="instruments" class="pat">
+<div class="wrap">
+<div class="sh rv"><h2>Discover Your Musical Journey</h2><div class="orn">✦</div></div>
+<div class="g6">
+<div class="ic rv"><div class="ph">Image placeholder: Carnatic Vocal</div><h3>Carnatic Vocal</h3></div>
+<div class="ic rv"><div class="ph">Image placeholder: Violin</div><h3>Violin</h3></div>
+<div class="ic rv"><div class="ph">Image placeholder: Veena</div><h3>Veena</h3></div>
+<div class="ic rv"><div class="ph">Image placeholder: Keyboard</div><h3>Keyboard</h3></div>
+<div class="ic rv"><div class="ph">Image placeholder: Mridangam</div><h3>Mridangam</h3></div>
+<div class="ic rv"><div class="ph">Image placeholder: Tabla</div><h3>Tabla</h3></div>
+</div>
+<div class="ctr"><a href="#instruments" class="btn gold">Explore All Instruments</a></div>
+</div>
+</section>
+
+<section class="iv pat">
+<div class="wrap">
+<div class="sh rv"><h2>Student Highlights</h2><p>Academy activities, events and student performances.</p><div class="orn">✦</div></div>
+<div class="gh">
+<div class="ph big">Academy photo to be added<br>(event or performance)</div>
+<div class="ph">Academy photo to be added</div><div class="ph">Academy photo to be added</div>
+<div class="ph">Academy photo to be added</div><div class="ph">Academy photo to be added</div>
+<div class="ph">Academy photo to be added</div><div class="ph">Academy photo to be added</div>
+</div></div>
+</section>
+
+<section id="reviews">
+<div class="wrap">
+<div class="sh rv"><h2>What Parents &amp; Students Say</h2><p>Reviews from Google</p><div class="orn">✦</div></div>
+<div class="rw" id="rw"></div>
+<div class="arr"><button id="pv" aria-label="Previous reviews">‹</button><button id="nx" aria-label="Next reviews">›</button></div>
+</div>
+</section>
+
+<section id="join" class="dk pat">
+<div class="wrap rv">
+<h2>Your Musical Journey Starts Here.</h2>
+<p>Join Sri Aiswaryaa Fine Arts and discover the beauty of Indian classical music.</p>
+<a class="btn gold" href="https://wa.me/60162129708?text=Hello%20Sri%20Aiswaryaa%20Fine%20Arts%2C%20I%20would%20like%20to%20enrol%20for%20the%202026%20intake." target="_blank" rel="noopener">Enrol Through WhatsApp</a>
+<div class="nums"><a href="tel:+60162129708">016-212 9708</a><a href="tel:+60162757538">016-275 7538</a></div>
+</div>
+</section>
+
+<section id="location" class="iv">
+<div class="wrap lg">
+<div class="rv">
+<h2 class="h2" style="margin-bottom:14px">Bukit Tinggi, Klang, Malaysia</h2>
+<p style="font-size:1.1rem;margin:0 0 6px">19-2, Jln Batu Nilam 5, Bandar Bukit Tinggi 1, 41200 Klang, Selangor</p>
+<p style="margin:0 0 24px;color:var(--gt)">(Opposite Giant Supermarket)</p>
+<a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=19-2%2C%20Jln%20Batu%20Nilam%205%2C%20Bandar%20Bukit%20Tinggi%201%2C%2041200%20Klang%2C%20Selangor" target="_blank" rel="noopener">Explore Our Location</a>
+</div>
+<div class="mp rv">📍<span>Bandar Bukit Tinggi 1, Klang</span></div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<div class="fg">
+<div><div class="logo" style="color:#f0cf86;margin-bottom:10px">Sri Aiswaryaa Fine Arts</div><p style="margin:0;opacity:.85">Preserving Tradition, Nurturing Talent.<br>19-2, Jln Batu Nilam 5, Bandar Bukit Tinggi 1, 41200 Klang, Selangor</p></div>
+<div><h3>Explore</h3><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#instruments">Instruments</a></li><li><a href="#location">Location</a></li><li><a href="#reviews">Reviews</a></li></ul></div>
+<div><h3>Connect</h3><ul><li><a href="#">Instagram (link to be added)</a></li><li><a href="#">Facebook (link to be added)</a></li><li><a href="https://wa.me/60162129708" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="#" data-p="privacy">Privacy Policy</a></li><li><a href="#" data-p="terms">Terms &amp; Conditions</a></li><li><a href="#" data-p="cookies">Cookie Policy</a></li></ul></div>
+</div>
+<div class="copy"><span>© 2026 Sri Aiswaryaa Fine Arts. All rights reserved.</span><span>Bukit Tinggi, Klang</span></div>
+</div>
+</footer>
+<div id="md"><div><button aria-label="Close">✕</button><h2 id="mt"></h2><div id="mb" style="all:unset"></div></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches,$=function(i){return document.getElementById(i)};
+/* mandala */
+var m=$('mand'),h='';for(var i=0;i<24;i++)h+='<path transform="rotate('+i*15+')" d="M0-92Q9-77 0-62Q-9-77 0-92"/>';m.insertAdjacentHTML('beforeend',h);
+/* facts */
+var F=[['❖','Choose Your Course','Explore our range of classical music courses.','Carnatic music grows from seven notes: Sa Ri Ga Ma Pa Dha Ni. 72 parent scales give rise to countless ragas.'],
+['♫','Attend Classes','Classes available for children and adults.','Indian classical music is a guru–shishya tradition, passed on person to person for generations. It’s never too late to begin.'],
+['✎','Learn & Practise','Build your skills with guidance from experienced teachers.','Beginners start with sarali varisai, simple note exercises that train the ear, voice and rhythm before songs.'],
+['★','Perform & Shine','Develop confidence through stage performances.','A student’s first full solo stage debut is called an arangetram, a proud milestone in Indian classical arts.'],
+['❀','Grow With Us','Become part of our musical family.','The Veena is linked with Goddess Saraswati, goddess of knowledge and the arts. Music here is a lifelong journey.']];
+$('gf').innerHTML=F.map(function(f){return '<div class="card rv" tabindex="0"><div class="ico">'+f[0]+'</div><h3>'+f[1]+'</h3><p>'+f[2]+'</p><small>Did you know? ›</small><div class="bk"><b>Did you know?</b>'+f[3]+'</div></div>'}).join('');
+$('gf').addEventListener('click',function(e){var c=e.target.closest('.card');if(c)c.classList.toggle('open')});
+/* reviews */
+var R=[["Paremala Lecthumanan","5 reviews","11 months ago","My daughter is learning Violin. The quality of teaching is very good, the center environment is very classical, and the master & teacher are very guided for growing up in musical instruments"],
+["Malathi Ganeson","4 reviews","11 months ago","A wonderful music institution with dedicated teachers and a supportive learning environment. The teachers are patient, knowledgeable, and truly passionate about music. Highly recommended for students of all ages."],
+["Saraswathy Suppiah","10 reviews","2 years ago","My daughter had the pleasure of learning from a music teacher who not only possesses extensive experience but also excels in delivering comprehensive and engaging lessons. Their well-honed teaching skills, coupled with a wealth of musical …"],
+["Sreejith Kumar","Local Guide · 14 reviews · 3 photos","11 months ago","Sri Aishwaryaa truly has some of the best teachers. My improvement with learning violin has been noticeable, thanks to the words of encouragement and dedication by my teachers."],
+["Saraswathithevy Muniandy","3 reviews","2 years ago","It’s a great place one could gain mastery on instruments and vocal, both practical and theory.... Our Gurus, The Principal Mrs.Maheswary, Master Mr.Praveen, and Grand Master, …"],
+["Kalay Selvi","Local Guide · 48 reviews · 18 photos","11 months ago","Very friendly and talented Masters. A place for your kids to learn they favorite music instruments, vocal ect."],
+["Misha Rao","5 reviews","2 years ago","I’m a vocal student at Sri Aishwaryaa Fine Arts. The training and coaching provided for me to excel in my singing is simply brilliant. The master who is coaching me, always ensure that I understand what I’m singing and share his insight …"],
+["MIEU Admin","1 review","2 years ago","Indian Classic Music centre. Well versed Masters. Contact them for more details to enrol your kids. Even adults can enrol as well. Best wishes."],
+["elizabeth joseph","1 review","2 years ago","I enjoy my learning experience in veenai,piano music instruments and feels great to have a good professional, friendly and understanding teachers.so grateful and lucky to find this music academy to continue my interest in music and thank u for the dedicated teacher ❤️❤️"],
+["Shakthikumar Narayanan","4 reviews","2 years ago","Very systematic fine arts...and very talented teacher from India....very impressed....May Matha Saraswati bless"],
+["Rajes Vijay","1 review","Edited 11 months ago","The place where my kids not only learning music but also enjoy the journey of musical exploration."],
+["Bangaramah Kanniah","1 review","11 months ago","Good centre. Great masters with a lot of experience."],
+["Rajeswary Muniandy","3 reviews","2 years ago","The great soul.... Great masters....I’m blessed to be part of their family"],
+["Presanna Ganison","6 reviews","2 years ago","Outstanding performances by the students. Amazing teachers."],
+["subha0930 seeny","5 reviews","2 years ago","Friendly master"]];
+$('rw').innerHTML=R.map(function(r){return '<div class="rc"><div class="rh"><div class="av">'+r[0][0].toUpperCase()+'</div><div><b>'+r[0]+'</b><i>'+r[1]+' · '+r[2]+'</i></div></div><p>'+r[3]+'</p></div>'}).join('');
+$('pv').onclick=function(){$('rw').scrollBy({left:-360,behavior:'smooth'})};$('nx').onclick=function(){$('rw').scrollBy({left:360,behavior:'smooth'})};
+/* policies */
+var P={privacy:['Privacy Policy','<p>Last updated: December 2026.</p><p>We only collect the details you choose to share when you contact Sri Aiswaryaa Fine Arts by WhatsApp or phone, such as your name, phone number and the student’s age and chosen instrument. We use them to reply to enquiries and manage enrolment.</p><p>We do not sell your personal data. We handle it in line with Malaysia’s Personal Data Protection Act 2010 and keep it only as long as needed.</p><p>This website has no sign-up forms. To view, correct or delete your details, message us on WhatsApp at 016-212 9708. We may update this policy from time to time.</p>'],
+terms:['Terms &amp; Conditions','<p>Last updated: December 2026.</p><p>This website gives information about Sri Aiswaryaa Fine Arts, Bukit Tinggi, Klang. By using it you agree to these terms.</p><p>Course availability, class schedules and fees are confirmed directly with the academy and may change. Enrolment is only confirmed by the academy.</p><p>The academy name, logo, photographs and content belong to Sri Aiswaryaa Fine Arts and may not be copied without permission. Reviews shown are from Google and reflect the views of their authors.</p><p>We aim to keep information accurate but are not liable for errors or for external sites linked here. These terms are governed by the laws of Malaysia.</p>'],
+cookies:['Cookie Policy','<p>Last updated: December 2026.</p><p>This website does not use advertising or tracking cookies. Your browser may store small technical files needed to load the site properly.</p><p>The site loads fonts from Google Fonts, and links to WhatsApp and Google Maps. Those services have their own privacy and cookie policies.</p><p>If we add analytics in future, we will update this policy.</p>']};
+var md=$('md');function cl(){md.classList.remove('show')}
+md.onclick=function(e){if(e.target===md||e.target.tagName==='BUTTON')cl()};addEventListener('keydown',function(e){if(e.key==='Escape')cl()});
+/* nav + smooth scroll */
+var b=document.querySelector('.burger'),l=$('links');
+b.onclick=function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰'};
+function go(id){var t=$(id);if(!t)return;var y=id==='home'?0:t.getBoundingClientRect().top+scrollY-66,s=scrollY,d=y-s;
+if(rm||!d){scrollTo(0,y);return}var T=Math.min(1200,Math.max(600,Math.abs(d)*.5)),t0=performance.now();
+(function st(n){var k=Math.min(1,(n-t0)/T),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;scrollTo(0,s+d*e);if(k<1)requestAnimationFrame(st)})(t0)}
+document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;
+if(a.dataset.p){e.preventDefault();$('mt').innerHTML=P[a.dataset.p][0];$('mb').innerHTML=P[a.dataset.p][1];md.classList.add('show');return}
+var h=a.getAttribute('href');if(h&&h.length>1&&h[0]==='#'){e.preventDefault();l.classList.remove('open');b.textContent='☰';go(h.slice(1))}else if(h==='#')e.preventDefault()});
+var ls=document.querySelectorAll('.links a[data-s]');
+if('IntersectionObserver' in window){var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)ls.forEach(function(a){a.classList.toggle('on',a.dataset.s===e.target.id)})})},{rootMargin:'-40% 0px -55% 0px'});
+['home','about','instruments','reviews','location'].forEach(function(i){so.observe($(i))});
+var els=document.querySelectorAll('.rv'),io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});els.forEach(function(e){io.observe(e)})}
+else document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')});
+/* 3D Veena (side gutter, renders only while scrolling) */
+var cv=$('v');if(!window.THREE){return}
+var r;try{r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch(x){return}
+r.setPixelRatio(Math.min(devicePixelRatio,1.5));
+var s=new THREE.Scene(),c=new THREE.PerspectiveCamera(35,1,.1,50);c.position.z=9;
+s.add(new THREE.AmbientLight(0xffe6b0,.75));var d=new THREE.DirectionalLight(0xfff0c8,1.3);d.position.set(3,4,5);s.add(d);
+var pl=new THREE.PointLight(0xd5a64a,1);pl.position.set(-4,-2,3);s.add(pl);
+var tc=document.createElement('canvas');tc.width=tc.height=256;var q=tc.getContext('2d');q.fillStyle='#7a3f18';q.fillRect(0,0,256,256);
+for(i=0;i<70;i++){q.strokeStyle='rgba(40,18,6,'+(.08+Math.random()*.16)+')';q.beginPath();q.moveTo(0,i*4);q.bezierCurveTo(80,i*4+8,170,i*4-8,256,i*4+Math.random()*3);q.stroke()}
+var MS=THREE.MeshStandardMaterial,wood=new MS({map:new THREE.CanvasTexture(tc),roughness:.4,metalness:.1}),dark=new MS({color:0x2e150a,roughness:.5}),gold=new MS({color:0xd5a64a,roughness:.28,metalness:.85});
+var SG=THREE.SphereGeometry,CG=THREE.CylinderGeometry,TG=THREE.TorusGeometry,BG=THREE.BoxGeometry,g=new THREE.Group();
+function M(geo,mat,x,y,z,sx,sy,sz){var o=new THREE.Mesh(geo,mat);o.position.set(x,y,z);if(sx)o.scale.set(sx,sy,sz);g.add(o);return o}
+M(new SG(1,36,24),wood,0,-2.3,0,1,1.05,.55);
+M(new TG(1,.03,8,64),gold,0,-2.3,0,1,1.05,1);
+[[.3,.53],[.6,.45],[.85,.3]].forEach(function(a){M(new TG(a[0],.022,6,40),gold,0,-2.3,a[1],1,1.05,1)});
+M(new CG(.15,.15,.05,24),gold,0,-2.3,.57).rotation.x=Math.PI/2;
+M(new CG(.14,.16,5,16),wood,0,.4,0);
+for(i=0;i<3;i++)M(new TG(.17,.02,6,20),gold,0,-1.95+i*.14,0).rotation.x=Math.PI/2;
+M(new BG(.46,3.4,.1),dark,0,.8,.15);
+for(i=0;i<13;i++)M(new BG(.5,.035,.05),gold,0,-.85+i*.26,.21);
+M(new BG(.5,.07,.1),gold,0,-1.5,.26);M(new BG(.5,.06,.08),gold,0,2.52,.22);
+M(new SG(.55,28,20),wood,0,3.05,-.45,1,1,.9);
+M(new TG(.3,.1,10,24,Math.PI*1.5),wood,0,3.5,-.1).rotation.z=1.2;
+M(new SG(.17,16,12),wood,.28,3.7,-.1);M(new SG(.04,8,6),gold,.34,3.74,.03);
+for(i=0;i<4;i++){var pg=M(new CG(.04,.04,.34,8),gold,i%2?.38:-.38,2.62+(i>>1)*.14,.05);pg.rotation.z=Math.PI/2}
+[-.15,-.05,.05,.15].forEach(function(x){M(new CG(.008,.008,4.05,6),gold,x,.52,.27)});
+[.3,.34,.38].forEach(function(x){M(new CG(.007,.007,4,6),gold,x,.5,.2)});
+g.rotation.z=.1;s.add(g);
+var tp=0,cp=0,mx=1,raf=0,W,H;
+function dr(){var k=Math.min(W/H*5.67/2.5,.85);g.scale.setScalar(k);g.rotation.y=.4+cp*Math.PI*6;g.position.y=Math.sin(cp*Math.PI*4)*.4;r.render(s,c)}
+function rs(){W=cv.clientWidth;H=cv.clientHeight;r.setSize(W,H,false);c.aspect=W/H;c.updateProjectionMatrix();mx=Math.max(1,document.documentElement.scrollHeight-innerHeight);tp=scrollY/mx;cp=tp;dr()}
+function tk(){raf=0;cp+=(tp-cp)*.14;if(Math.abs(tp-cp)<.0004)cp=tp;dr();if(cp!==tp)raf=requestAnimationFrame(tk)}
+addEventListener('scroll',function(){tp=Math.min(1,scrollY/mx);if(!raf)raf=requestAnimationFrame(tk)},{passive:true});
+addEventListener('resize',rs);addEventListener('load',rs);rs();
+})();
+</script>
+</body>
+</html>
