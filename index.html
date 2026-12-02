@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#FFFDD0;--iv:#F8F3E9;--gold:#D5A64A;--gt:#8a5f12;--b:#762E43;--bd:#3d1421;--ink:#3b1a26;--g:70px;
+:root{--cream:#FFFDD0;--iv:#F8F3E9;--gold:#D5A64A;--gt:#800020;--b:#800020;--bd:#800020;--ink:#3b1a26;--g:70px;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(min-width:600px){:root{--g:120px}}@media(min-width:1100px){:root{--g:180px}}
 html{scroll-behavior:auto}
@@ -20,7 +20,7 @@ section{position:relative;padding:96px 0}
 .pat{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cpath d='M32 4l28 28-28 28L4 32z M32 18l14 14-14 14-14-14z' fill='none' stroke='%23D5A64A' stroke-opacity='.18'/%3E%3Ccircle cx='32' cy='32' r='3' fill='none' stroke='%23D5A64A' stroke-opacity='.25'/%3E%3C/svg%3E")}
 .iv{background-color:var(--iv)}
 .dk{background:linear-gradient(160deg,var(--b),var(--bd));color:var(--cream)}
-.dk h2{color:#f0cf86}
+.dk h2{color:#D5A64A}
 .sh{text-align:center;max-width:640px;margin:0 auto 52px}
 .sh h2,.h2{font-size:clamp(2.1rem,4.6vw,3.3rem);color:var(--b)}
 .sh p{margin:12px 0 0;opacity:.85}
@@ -28,12 +28,12 @@ section{position:relative;padding:96px 0}
 .orn::before,.orn::after{content:"";height:1px;width:70px;background:linear-gradient(90deg,transparent,var(--gold))}
 .orn::after{transform:scaleX(-1)}
 .btn{display:inline-block;padding:13px 28px;border-radius:40px;font:500 1rem 'Jost',sans-serif;border:1px solid var(--gold);transition:transform .3s,box-shadow .3s,background .3s;cursor:pointer;background:none;color:var(--b)}
-.gold{background:linear-gradient(135deg,#ecc97a,var(--gold) 55%,#b98a32);color:#2a1a10;box-shadow:0 6px 20px rgba(213,166,74,.35)}
-.gold:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(213,166,74,.55)}
-.ghost{border-color:var(--b)}.ghost:hover{background:rgba(118,46,67,.08)}
+.gold{background:#D5A64A;color:#800020}
+.gold:hover{transform:translateY(-2px);background:#e0b45a}
+.ghost{border-color:var(--b)}.ghost:hover{background:rgba(128,0,32,.08)}
 .dk .ghost{color:var(--cream);border-color:var(--gold)}
 :focus-visible{outline:2px solid var(--b);outline-offset:3px}
-nav{position:fixed;top:0;left:0;right:var(--g);z-index:50;padding-top:env(safe-area-inset-top,0px);background:rgba(255,253,208,.97);border-bottom:1px solid var(--gold);box-shadow:0 2px 18px rgba(118,46,67,.08)}
+nav{position:fixed;top:0;left:0;right:var(--g);z-index:50;padding-top:env(safe-area-inset-top,0px);background:rgba(255,253,208,.97);border-bottom:1px solid var(--gold);box-shadow:0 2px 18px rgba(128,0,32,.08)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;max-width:none;padding:0 22px}
 .logo{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:var(--b);white-space:nowrap}
 .links{display:flex;gap:26px;align-items:center}
@@ -42,47 +42,47 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .links a.on::after,.links a:not(.btn):hover::after{transform:scaleX(1)}
 nav .btn{padding:9px 22px}
 .burger{display:none;background:none;border:0;color:var(--b);font-size:1.7rem;cursor:pointer}
-#home{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;overflow:hidden;background:radial-gradient(ellipse 55% 65% at 80% 40%,rgba(213,166,74,.35),transparent 70%),radial-gradient(ellipse 40% 40% at 5% 95%,rgba(118,46,67,.14),transparent 70%),var(--cream)}
+#home{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;overflow:hidden;background:var(--cream)}
 .mand{position:absolute;right:-12%;top:50%;width:min(760px,95%);opacity:.5;animation:sp 140s linear infinite;pointer-events:none}
 @keyframes sp{from{transform:translateY(-50%) rotate(0)}to{transform:translateY(-50%) rotate(360deg)}}
 .hg{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;position:relative}
 .tag{display:inline-block;border:1px solid var(--gold);background:rgba(255,255,255,.5);padding:6px 16px;border-radius:30px;color:var(--gt);font-size:.9rem;margin-bottom:22px}
-#home h1{font-size:clamp(2.7rem,6.4vw,5.2rem);background:linear-gradient(120deg,#762E43,#3d1421 45%,#b98a32 75%,#762E43);-webkit-background-clip:text;background-clip:text;color:transparent}
+#home h1{font-size:clamp(2.7rem,6.4vw,5.2rem);color:var(--b)}
 .sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.4rem,3vw,2rem);color:var(--gt);margin:14px 0 6px}
 .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-.frame{position:relative;aspect-ratio:4/5;width:100%;max-width:400px;margin:auto;border-radius:200px 200px 14px 14px;border:2px solid var(--gold);padding:10px;box-shadow:0 0 0 8px rgba(213,166,74,.15),0 24px 60px rgba(118,46,67,.22)}
+.frame{position:relative;aspect-ratio:4/5;width:100%;max-width:400px;margin:auto;border-radius:200px 200px 14px 14px;border:2px solid var(--gold);padding:10px;box-shadow:0 0 0 8px rgba(213,166,74,.15),0 24px 60px rgba(128,0,32,.22)}
 .frame .ph{height:100%;border-radius:190px 190px 6px 6px}
-.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;font-size:.88rem;color:#7a5560;border:1.5px dashed var(--gold);background:linear-gradient(160deg,#f7edb4,#efe0a0)}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;font-size:.88rem;color:#7a5560;border:1.5px dashed var(--gold);background:#fff3a3}
 .dk .ph{color:var(--cream);background:rgba(255,253,208,.08)}
 .note{position:absolute;color:var(--gold);font-size:1.7rem;pointer-events:none;animation:fl 8s ease-in-out infinite}
 @keyframes fl{0%,100%{transform:translateY(0);opacity:.3}50%{transform:translateY(-24px);opacity:.9}}
 .gf{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
-.card{position:relative;min-height:290px;padding:28px 20px;border:1px solid var(--gold);border-radius:14px;background:#fff;box-shadow:0 0 0 5px rgba(213,166,74,.12),0 10px 26px rgba(118,46,67,.1);overflow:hidden;cursor:pointer;transition:transform .35s}
+.card{position:relative;min-height:290px;padding:28px 20px;border:1px solid var(--gold);border-radius:14px;background:#fff;box-shadow:0 0 0 5px rgba(213,166,74,.12),0 10px 26px rgba(128,0,32,.1);overflow:hidden;cursor:pointer;transition:transform .35s}
 .card:hover{transform:translateY(-6px)}
 .ico{width:54px;height:54px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gt);font-size:1.5rem;margin-bottom:14px;background:var(--cream)}
 .card h3{font-size:1.5rem;margin-bottom:8px;color:var(--b)}
 .card p{margin:0;font-size:.95rem}
 .card small{position:absolute;left:20px;bottom:16px;color:var(--gt);font-weight:500}
 .bk{position:absolute;inset:0;padding:26px 20px;background:linear-gradient(160deg,var(--b),var(--bd));color:var(--cream);opacity:0;transition:opacity .35s;font-size:.93rem}
-.bk b{display:block;font:600 1.4rem 'Cormorant Garamond',serif;color:#f0cf86;margin-bottom:8px}
+.bk b{display:block;font:600 1.4rem 'Cormorant Garamond',serif;color:#D5A64A;margin-bottom:8px}
 .card:hover .bk,.card:focus .bk,.card.open .bk{opacity:1}
 .wg{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
 .wg .ph{aspect-ratio:4/5;border-radius:14px;border:2px solid var(--gold)}
 .pt{display:flex;gap:16px;padding:16px 0;border-top:1px solid rgba(213,166,74,.4);font-size:1.08rem}
 .pt span{color:var(--gold);font-size:1.3rem}
 .g6{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
-.ic{border-radius:14px;overflow:hidden;border:1px solid var(--gold);background:#fff;transition:transform .35s,box-shadow .35s;box-shadow:0 8px 22px rgba(118,46,67,.1)}
+.ic{border-radius:14px;overflow:hidden;border:1px solid var(--gold);background:#fff;transition:transform .35s,box-shadow .35s;box-shadow:0 8px 22px rgba(128,0,32,.1)}
 .ic .ph{aspect-ratio:4/3;border:0;border-bottom:1px dashed var(--gold);border-radius:0}
-.ic:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(118,46,67,.22)}
+.ic:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(128,0,32,.22)}
 .ic h3{padding:16px 20px;font-size:1.55rem;color:var(--b)}
 .ctr{text-align:center;margin-top:44px}
 .gh{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:160px;gap:14px}
 .gh .ph{border-radius:10px}.gh .big{grid-column:span 2;grid-row:span 2}
 .rw{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 20px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
-.rc{flex:0 0 min(340px,82%);scroll-snap-align:start;background:#fff;border:1px solid var(--gold);border-radius:14px;padding:22px;box-shadow:0 8px 22px rgba(118,46,67,.1)}
+.rc{flex:0 0 min(340px,82%);scroll-snap-align:start;background:#fff;border:1px solid var(--gold);border-radius:14px;padding:22px;box-shadow:0 8px 22px rgba(128,0,32,.1)}
 .rc p{margin:12px 0 0;font-size:.97rem}
 .rh{display:flex;gap:12px;align-items:center}
-.av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#ecc97a,var(--gold));display:grid;place-items:center;font:700 1.3rem 'Cormorant Garamond',serif;color:#3d1421;flex:none}
+.av{width:44px;height:44px;border-radius:50%;background:var(--gold);display:grid;place-items:center;font:500 1.25rem 'Jost',sans-serif;color:#fff;flex:none}
 .rh b{display:block;line-height:1.3;color:var(--b)}.rh i{font-size:.8rem;opacity:.7;font-style:normal}
 .arr{display:flex;gap:10px;justify-content:center;margin-top:10px}
 .arr button{width:46px;height:46px;border-radius:50%;border:1px solid var(--b);background:none;color:var(--b);font-size:1.3rem;cursor:pointer}
@@ -90,17 +90,17 @@ nav .btn{padding:9px 22px}
 #join{text-align:center;border-block:1px solid var(--gold)}
 #join h2{font-size:clamp(2.2rem,5.4vw,4rem)}
 #join p{max-width:560px;margin:18px auto 30px;opacity:.9}
-.nums{margin-top:26px;display:flex;gap:28px;justify-content:center;flex-wrap:wrap;font:600 1.7rem 'Cormorant Garamond',serif;color:#f0cf86}
+.nums{margin-top:26px;display:flex;gap:28px;justify-content:center;flex-wrap:wrap;font:600 1.7rem 'Cormorant Garamond',serif;color:#D5A64A}
 .lg{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:center}
-.mp{position:relative;aspect-ratio:16/10;border-radius:14px;border:2px solid var(--gold);background:repeating-linear-gradient(0deg,transparent 0 38px,rgba(213,166,74,.3) 38px 39px),repeating-linear-gradient(90deg,transparent 0 38px,rgba(213,166,74,.3) 38px 39px),#f7edb4;display:grid;place-items:center;color:var(--b);font-size:3rem}
-.mp span{font:600 1rem 'Jost',sans-serif;background:var(--cream);border:1px solid var(--gold);border-radius:30px;padding:6px 16px;margin-top:-10px}
 footer{background:var(--bd);color:var(--cream);border-top:3px solid var(--gold);padding:56px 0 26px;font-size:.95rem}
 .fg{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:34px}
-footer h3{font-size:1.3rem;color:#f0cf86;margin-bottom:10px}
+footer h3{font-size:1.3rem;color:#D5A64A;margin-bottom:10px}
 footer li{list-style:none;margin:6px 0}footer ul{padding:0;margin:0}
 footer a:hover{color:var(--gold)}
 .copy{margin-top:34px;padding-top:18px;border-top:1px solid rgba(213,166,74,.3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;opacity:.8;font-size:.88rem}
-#v{position:fixed;top:0;right:0;width:var(--g);height:100%;z-index:60;pointer-events:none;background:linear-gradient(90deg,#f1e6a0,#FFFDD0);border-left:1px solid var(--gold)}
+#v{position:fixed;top:0;right:0;width:var(--g);height:100%;z-index:60;pointer-events:none;background:#fff7b0;border-left:1px solid var(--gold)}
+#md h3{font:600 1.25rem 'Cormorant Garamond',serif;color:var(--b);margin:16px 0 4px}#md p{font-size:.95rem;margin:0 0 8px}
+.mp{aspect-ratio:16/10;border-radius:14px;border:2px solid var(--gold);overflow:hidden;background:#fff3a3}.mp iframe{width:100%;height:100%;border:0;display:block}
 #md{position:fixed;inset:0;z-index:100;background:rgba(40,12,22,.6);display:none;align-items:center;justify-content:center;padding:20px}
 #md.show{display:flex}
 #md div{background:var(--cream);border:2px solid var(--gold);border-radius:14px;max-width:640px;max-height:84vh;overflow:auto;padding:30px;position:relative}
@@ -115,6 +115,7 @@ footer a:hover{color:var(--gold)}
 section{padding:70px 0}.frame{max-width:290px}}
 @media(max-width:560px){.logo{font-size:1.05rem}.gh{grid-auto-rows:120px}.nums{font-size:1.4rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+#home,#home .tag,#home .sub,#home h1,#home .ghost{color:#000}#home .ghost{border-color:#000}.btn.gold{color:#000}nav .logo,.links a:not(.btn){color:#000}
 </style>
 </head>
 <body>
@@ -132,7 +133,7 @@ section{padding:70px 0}.frame{max-width:290px}}
 <span class="note" style="left:6%;top:24%">♪</span><span class="note" style="left:46%;top:14%;animation-delay:-3s">♫</span><span class="note" style="left:50%;bottom:10%;animation-delay:-5s">♩</span>
 <div class="wrap hg">
 <div>
-<span class="tag">Proudly opens New Intake 2026 for Classical Music Classes.</span>
+<span class="tag">Proudly opens New Intake 2027 for Classical Music Classes.</span>
 <h1>Sri Aiswaryaa Fine Arts</h1>
 <p class="sub">Preserving Tradition, Nurturing Talent.</p>
 <p>Classical Music &amp; Arts Academy</p>
@@ -153,7 +154,7 @@ section{padding:70px 0}.frame{max-width:290px}}
 <div class="wrap wg">
 <div class="ph rv">PHOTO PLACEHOLDER<br>Teacher guiding a student with a traditional instrument</div>
 <div class="rv">
-<h2 class="h2" style="color:#f0cf86;margin-bottom:24px">Why Choose Sri Aiswaryaa?</h2>
+<h2 class="h2" style="color:#D5A64A;margin-bottom:24px">Why Choose Sri Aiswaryaa?</h2>
 <div class="pt"><span>✦</span><div>Trained and experienced teachers.</div></div>
 <div class="pt"><span>✦</span><div>Focus on basics, discipline and stage performance.</div></div>
 <div class="pt"><span>✦</span><div>Traditional and proven teaching methods.</div></div>
@@ -199,7 +200,7 @@ section{padding:70px 0}.frame{max-width:290px}}
 <div class="wrap rv">
 <h2>Your Musical Journey Starts Here.</h2>
 <p>Join Sri Aiswaryaa Fine Arts and discover the beauty of Indian classical music.</p>
-<a class="btn gold" href="https://wa.me/60162129708?text=Hello%20Sri%20Aiswaryaa%20Fine%20Arts%2C%20I%20would%20like%20to%20enrol%20for%20the%202026%20intake." target="_blank" rel="noopener">Enrol Through WhatsApp</a>
+<a class="btn gold" href="https://wa.me/60162129708?text=Hello%20Sri%20Aiswaryaa%20Fine%20Arts%2C%20I%20would%20like%20to%20enrol%20for%20the%202027%20intake." target="_blank" rel="noopener">Enrol Through WhatsApp</a>
 <div class="nums"><a href="tel:+60162129708">016-212 9708</a><a href="tel:+60162757538">016-275 7538</a></div>
 </div>
 </section>
@@ -212,16 +213,16 @@ section{padding:70px 0}.frame{max-width:290px}}
 <p style="margin:0 0 24px;color:var(--gt)">(Opposite Giant Supermarket)</p>
 <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=19-2%2C%20Jln%20Batu%20Nilam%205%2C%20Bandar%20Bukit%20Tinggi%201%2C%2041200%20Klang%2C%20Selangor" target="_blank" rel="noopener">Explore Our Location</a>
 </div>
-<div class="mp rv">📍<span>Bandar Bukit Tinggi 1, Klang</span></div>
+<div class="mp rv"><iframe title="Sri Aiswaryaa Fine Arts location map" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=19-2%2C%20Jln%20Batu%20Nilam%205%2C%20Bandar%20Bukit%20Tinggi%201%2C%2041200%20Klang%2C%20Selangor&amp;output=embed"></iframe></div>
 </div>
 </section>
 
 <footer>
 <div class="wrap">
 <div class="fg">
-<div><div class="logo" style="color:#f0cf86;margin-bottom:10px">Sri Aiswaryaa Fine Arts</div><p style="margin:0;opacity:.85">Preserving Tradition, Nurturing Talent.<br>19-2, Jln Batu Nilam 5, Bandar Bukit Tinggi 1, 41200 Klang, Selangor</p></div>
+<div><div class="logo" style="color:#D5A64A;margin-bottom:10px">Sri Aiswaryaa Fine Arts</div><p style="margin:0;opacity:.85">Preserving Tradition, Nurturing Talent.<br>19-2, Jln Batu Nilam 5, Bandar Bukit Tinggi 1, 41200 Klang, Selangor</p></div>
 <div><h3>Explore</h3><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#instruments">Instruments</a></li><li><a href="#location">Location</a></li><li><a href="#reviews">Reviews</a></li></ul></div>
-<div><h3>Connect</h3><ul><li><a href="#">Instagram (link to be added)</a></li><li><a href="#">Facebook (link to be added)</a></li><li><a href="https://wa.me/60162129708" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="#" data-p="privacy">Privacy Policy</a></li><li><a href="#" data-p="terms">Terms &amp; Conditions</a></li><li><a href="#" data-p="cookies">Cookie Policy</a></li></ul></div>
+<div><h3>Connect</h3><ul><li><a href="https://www.instagram.com/safa_music_klang?dmpr=MTFrZTdtN3A4Y2dubg==" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/aiswaryafinearts/?ref=NONE_xav_ig_profile_page_web#" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@mahees7878" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://wa.me/60162129708" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="#" data-p="privacy">Privacy Policy</a></li><li><a href="#" data-p="terms">Terms &amp; Conditions</a></li><li><a href="#" data-p="cookies">Cookie Policy</a></li></ul></div>
 </div>
 <div class="copy"><span>© 2026 Sri Aiswaryaa Fine Arts. All rights reserved.</span><span>Bukit Tinggi, Klang</span></div>
 </div>
@@ -258,12 +259,12 @@ var R=[["Paremala Lecthumanan","5 reviews","11 months ago","My daughter is learn
 ["Rajeswary Muniandy","3 reviews","2 years ago","The great soul.... Great masters....I’m blessed to be part of their family"],
 ["Presanna Ganison","6 reviews","2 years ago","Outstanding performances by the students. Amazing teachers."],
 ["subha0930 seeny","5 reviews","2 years ago","Friendly master"]];
-$('rw').innerHTML=R.map(function(r){return '<div class="rc"><div class="rh"><div class="av">'+r[0][0].toUpperCase()+'</div><div><b>'+r[0]+'</b><i>'+r[1]+' · '+r[2]+'</i></div></div><p>'+r[3]+'</p></div>'}).join('');
+var C=['#7B1FA2','#D93025','#F29900','#188038','#1A73E8'];$('rw').innerHTML=R.map(function(r,i){return '<div class="rc"><div class="rh"><div class="av" style="background:'+C[i%5]+'">'+r[0][0].toUpperCase()+'</div><div><b>'+r[0]+'</b><i>'+r[1]+' · '+r[2]+'</i></div></div><p>'+r[3]+'</p></div>'}).join('');
 $('pv').onclick=function(){$('rw').scrollBy({left:-360,behavior:'smooth'})};$('nx').onclick=function(){$('rw').scrollBy({left:360,behavior:'smooth'})};
 /* policies */
-var P={privacy:['Privacy Policy','<p>Last updated: December 2026.</p><p>We only collect the details you choose to share when you contact Sri Aiswaryaa Fine Arts by WhatsApp or phone, such as your name, phone number and the student’s age and chosen instrument. We use them to reply to enquiries and manage enrolment.</p><p>We do not sell your personal data. We handle it in line with Malaysia’s Personal Data Protection Act 2010 and keep it only as long as needed.</p><p>This website has no sign-up forms. To view, correct or delete your details, message us on WhatsApp at 016-212 9708. We may update this policy from time to time.</p>'],
-terms:['Terms &amp; Conditions','<p>Last updated: December 2026.</p><p>This website gives information about Sri Aiswaryaa Fine Arts, Bukit Tinggi, Klang. By using it you agree to these terms.</p><p>Course availability, class schedules and fees are confirmed directly with the academy and may change. Enrolment is only confirmed by the academy.</p><p>The academy name, logo, photographs and content belong to Sri Aiswaryaa Fine Arts and may not be copied without permission. Reviews shown are from Google and reflect the views of their authors.</p><p>We aim to keep information accurate but are not liable for errors or for external sites linked here. These terms are governed by the laws of Malaysia.</p>'],
-cookies:['Cookie Policy','<p>Last updated: December 2026.</p><p>This website does not use advertising or tracking cookies. Your browser may store small technical files needed to load the site properly.</p><p>The site loads fonts from Google Fonts, and links to WhatsApp and Google Maps. Those services have their own privacy and cookie policies.</p><p>If we add analytics in future, we will update this policy.</p>']};
+var P={privacy:['Privacy Policy','<p>Last updated: 2 December 2026.</p><h3>1. Who we are</h3><p>This website is operated by Sri Aiswaryaa Fine Arts (“the Academy”, “we”, “us”), a classical music and arts academy at 19-2, Jln Batu Nilam 5, Bandar Bukit Tinggi 1, 41200 Klang, Selangor, Malaysia. This notice explains how we handle personal data in line with Malaysia’s Personal Data Protection Act 2010 (“PDPA”).</p><h3>2. Personal data we collect</h3><p>This website has no forms or accounts. We only collect what you choose to give us when you contact us by WhatsApp, phone or in person, such as your name, phone number, the student’s name and age, and the course or instrument you are interested in. Our hosting provider and the third-party services listed below may also automatically record technical data such as your IP address, browser type and device. Please do not send sensitive personal data (such as health, religious or financial details) through this website.</p><h3>3. How we use it</h3><p>To reply to enquiries, arrange classes and enrolment, manage communication with students and parents or guardians, keep records, and meet legal obligations. We will not use your data for unrelated purposes without your consent.</p><h3>4. Children</h3><p>Many of our students are under 18. If you give us a child’s details, you confirm that you are the parent or legal guardian, or have their permission, to do so.</p><h3>5. Disclosure</h3><p>We do not sell your personal data. We may share it with our teachers and staff, with service providers that help us operate (for example messaging and hosting services), and with authorities where the law requires. Some providers may store data outside Malaysia; we take reasonable steps to protect it.</p><h3>6. Third-party services</h3><p>This website uses or links to WhatsApp, Google Maps, Google Fonts, Cloudflare’s cdnjs, Instagram, Facebook and TikTok. They have their own privacy policies and we are not responsible for their practices.</p><h3>7. Security and retention</h3><p>We take reasonable steps to protect personal data from loss, misuse or unauthorised access, but no method of transmission over the internet is completely secure. We keep data only as long as needed for the purposes above or as the law requires.</p><h3>8. Your rights</h3><p>Under the PDPA you may ask to access or correct your personal data, withdraw your consent, or ask us to limit how we use it. Contact us using the details below. We may ask you to verify your identity and may charge a fee where the law permits.</p><h3>9. Changes and contact</h3><p>We may update this notice from time to time; the date above shows the latest version. Questions or requests: WhatsApp or call 016-212 9708 or 016-275 7538.</p>'],
+terms:['Terms &amp; Conditions','<p>Last updated: 2 December 2026.</p><h3>1. Acceptance</h3><p>By using this website you agree to these terms. If you do not agree, please do not use it.</p><h3>2. Information only</h3><p>This website gives general information about Sri Aiswaryaa Fine Arts (“the Academy”). It is not an offer or a contract. Course availability, class schedules, age requirements and fees are confirmed directly with the Academy and may change without notice. Enrolment is only confirmed by the Academy.</p><h3>3. No guarantee of results</h3><p>Musical progress depends on many factors including practice and attendance. We do not guarantee exam results, performance outcomes or any particular level of skill.</p><h3>4. Acceptable use</h3><p>You must not misuse the website, including copying or scraping its content, trying to disrupt or gain unauthorised access to it, or using it for any unlawful purpose.</p><h3>5. Intellectual property</h3><p>The Academy’s name, logo, text, photographs and other content are owned by the Academy or its licensors and may not be copied, reproduced or used without written permission.</p><h3>6. Reviews and third-party content</h3><p>Reviews shown are opinions written by third parties on Google. They are reproduced for information, have not been verified by the website designer, and do not represent the views of the Academy beyond what it states itself.</p><h3>7. External links</h3><p>This website links to third-party sites and services (such as WhatsApp, Google Maps, Instagram, Facebook and TikTok). We do not control them and are not responsible for their content, availability or policies.</p><h3>8. Disclaimer and limitation of liability</h3><p>The website is provided “as is” and “as available”. We take reasonable care to keep information accurate but give no warranty that it is complete, current or error-free, or that the site will be uninterrupted or free of harmful components. To the fullest extent permitted by law, the Academy and the website’s designer are not liable for any indirect or consequential loss, or any loss arising from your use of, or reliance on, this website. Nothing in these terms excludes liability that cannot be excluded under Malaysian law.</p><h3>9. Changes</h3><p>We may change these terms or the website at any time. Continued use means you accept the updated terms.</p><h3>10. Governing law and contact</h3><p>These terms are governed by the laws of Malaysia and the Malaysian courts have jurisdiction over any dispute. Contact: WhatsApp or call 016-212 9708 or 016-275 7538.</p>'],
+cookies:['Cookie Policy','<p>Last updated: 2 December 2026.</p><h3>1. What cookies are</h3><p>Cookies are small files that a website or a service it uses can store on your device to remember information or recognise your browser.</p><h3>2. Our use of cookies</h3><p>This website does not set its own cookies and does not use advertising, tracking or analytics cookies.</p><h3>3. Third-party services</h3><p>Some content is loaded from other providers: Google Fonts (fonts), Cloudflare cdnjs (a 3D graphics library) and Google Maps (the location map). When these load, the provider may receive your IP address and may set its own cookies or similar technologies. Links to WhatsApp, Instagram, Facebook and TikTok only connect you to those services when you click them, and they are governed by their own policies.</p><h3>4. Managing cookies</h3><p>You can block or delete cookies in your browser settings. Blocking third-party content may stop parts of the website, such as the map, from displaying.</p><h3>5. Changes and contact</h3><p>If we add analytics, advertising or other cookies in future, we will update this policy and ask for your consent where the law requires. Questions: WhatsApp or call 016-212 9708 or 016-275 7538.</p>']};
 var md=$('md');function cl(){md.classList.remove('show')}
 md.onclick=function(e){if(e.target===md||e.target.tagName==='BUTTON')cl()};addEventListener('keydown',function(e){if(e.key==='Escape')cl()});
 /* nav + smooth scroll */
@@ -289,7 +290,7 @@ s.add(new THREE.AmbientLight(0xffe6b0,.75));var d=new THREE.DirectionalLight(0xf
 var pl=new THREE.PointLight(0xd5a64a,1);pl.position.set(-4,-2,3);s.add(pl);
 var tc=document.createElement('canvas');tc.width=tc.height=256;var q=tc.getContext('2d');q.fillStyle='#7a3f18';q.fillRect(0,0,256,256);
 for(i=0;i<70;i++){q.strokeStyle='rgba(40,18,6,'+(.08+Math.random()*.16)+')';q.beginPath();q.moveTo(0,i*4);q.bezierCurveTo(80,i*4+8,170,i*4-8,256,i*4+Math.random()*3);q.stroke()}
-var MS=THREE.MeshStandardMaterial,wood=new MS({map:new THREE.CanvasTexture(tc),roughness:.4,metalness:.1}),dark=new MS({color:0x2e150a,roughness:.5}),gold=new MS({color:0xd5a64a,roughness:.28,metalness:.85});
+var MS=THREE.MeshStandardMaterial,wood=new MS({map:new THREE.CanvasTexture(tc),roughness:.8,metalness:0}),dark=new MS({color:0x2e150a,roughness:.5}),gold=new MS({color:0xd5a64a,roughness:.7,metalness:.2});
 var SG=THREE.SphereGeometry,CG=THREE.CylinderGeometry,TG=THREE.TorusGeometry,BG=THREE.BoxGeometry,g=new THREE.Group();
 function M(geo,mat,x,y,z,sx,sy,sz){var o=new THREE.Mesh(geo,mat);o.position.set(x,y,z);if(sx)o.scale.set(sx,sy,sz);g.add(o);return o}
 M(new SG(1,36,24),wood,0,-2.3,0,1,1.05,.55);
