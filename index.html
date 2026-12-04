@@ -116,6 +116,8 @@ section{padding:70px 0}.frame{max-width:290px}}
 @media(max-width:560px){.logo{font-size:1.05rem}.gh{grid-auto-rows:120px}.nums{font-size:1.4rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 #home,#home .tag,#home .sub,#home h1,#home .ghost{color:#000}#home .ghost{border-color:#000}.btn.gold{color:#000}nav .logo,.links a:not(.btn){color:#000}
+.pic{margin:0;border-radius:10px;overflow:hidden;border:2px solid var(--gold);background:#efe0a0}.pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.pic:hover img{transform:scale(1.04)}.whyp{aspect-ratio:1/1.1;border-radius:14px}
+@media(max-width:1000px){.whyp{max-width:420px;margin:auto}}
 </style>
 </head>
 <body>
@@ -152,7 +154,7 @@ section{padding:70px 0}.frame{max-width:290px}}
 
 <section id="about" class="dk pat">
 <div class="wrap wg">
-<div class="ph rv">PHOTO PLACEHOLDER<br>Teacher guiding a student with a traditional instrument</div>
+<figure class="pic whyp rv"><img src="images/why-choose.jpg" alt="Students playing veena and violin together at an academy performance" width="956" height="716" loading="lazy" decoding="async"></figure>
 <div class="rv">
 <h2 class="h2" style="color:#D5A64A;margin-bottom:24px">Why Choose Sri Aiswaryaa?</h2>
 <div class="pt"><span>✦</span><div>Trained and experienced teachers.</div></div>
@@ -181,10 +183,13 @@ section{padding:70px 0}.frame{max-width:290px}}
 <div class="wrap">
 <div class="sh rv"><h2>Student Highlights</h2><p>Academy activities, events and student performances.</p><div class="orn">✦</div></div>
 <div class="gh">
-<div class="ph big">Academy photo to be added<br>(event or performance)</div>
-<div class="ph">Academy photo to be added</div><div class="ph">Academy photo to be added</div>
-<div class="ph">Academy photo to be added</div><div class="ph">Academy photo to be added</div>
-<div class="ph">Academy photo to be added</div><div class="ph">Academy photo to be added</div>
+<figure class="pic big"><img src="images/highlight-1.jpg" alt="Academy students on stage at a performance event" width="1100" height="445" loading="lazy" decoding="async"></figure>
+<figure class="pic"><img src="images/highlight-2.jpg" alt="Students singing and playing veena during an academy performance" width="1100" height="619" loading="lazy" decoding="async"></figure>
+<figure class="pic"><img src="images/highlight-3.jpg" alt="Students singing and playing veena at an academy event" width="1100" height="619" loading="lazy" decoding="async"></figure>
+<figure class="pic"><img src="images/highlight-4.jpg" alt="Students playing veena and singing with microphones" width="1000" height="563" loading="lazy" decoding="async"></figure>
+<figure class="pic"><img src="images/highlight-5.jpg" alt="Group of students performing on veena and keyboard in a hall" width="1100" height="619" loading="lazy" decoding="async"></figure>
+<figure class="pic"><img src="images/highlight-6.jpg" alt="Students singing with microphones while others play veena" width="1100" height="619" loading="lazy" decoding="async"></figure>
+<figure class="pic"><img src="images/highlight-7.jpg" alt="Students and teachers performing on veena, violin and mridangam at an outdoor event" width="1100" height="619" loading="lazy" decoding="async"></figure>
 </div></div>
 </section>
 
@@ -307,7 +312,6 @@ M(new TG(.3,.1,10,24,Math.PI*1.5),wood,0,3.5,-.1).rotation.z=1.2;
 M(new SG(.17,16,12),wood,.28,3.7,-.1);M(new SG(.04,8,6),gold,.34,3.74,.03);
 for(i=0;i<4;i++){var pg=M(new CG(.04,.04,.34,8),gold,i%2?.38:-.38,2.62+(i>>1)*.14,.05);pg.rotation.z=Math.PI/2}
 [-.15,-.05,.05,.15].forEach(function(x){M(new CG(.008,.008,4.05,6),gold,x,.52,.27)});
-[.3,.34,.38].forEach(function(x){M(new CG(.007,.007,4,6),gold,x,.5,.2)});
 g.rotation.z=.1;s.add(g);
 var tp=0,cp=0,mx=1,raf=0,W,H;
 function dr(){var k=Math.min(W/H*5.67/2.5,.85);g.scale.setScalar(k);g.rotation.y=.4+cp*Math.PI*6;g.position.y=Math.sin(cp*Math.PI*4)*.4;r.render(s,c)}
